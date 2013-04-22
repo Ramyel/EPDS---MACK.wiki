@@ -4,3 +4,6 @@ Use Cases:
 
 [Efetuar Login](https://github.com/Ramyel/EPDS---MACK/wiki/UC01.001---Efetuar-Login)
 
+
+[Página Inicial](https://github.com/Ramyel/EPDS---MACK/wiki)
+
