@@ -4,6 +4,13 @@ Use Cases:
 
 [Efetuar Login](https://github.com/Ramyel/EPDS---MACK/wiki/UC01.001---Efetuar-Login)
 
+[Sacar Valor](https://github.com/Ramyel/EPDS---MACK/wiki/UC01.002-Sacar-Valor)
+
+[Efetuar Depósito](https://github.com/Ramyel/EPDS---MACK/wiki/UC01.003-Efetuar-Dep%C3%B3sito)
+
+[Efetuar Transferência](https://github.com/Ramyel/EPDS---MACK/wiki/UC01.004-Efetuar-Transfer%C3%AAncia)
+
+[Efetuar Consulta](https://github.com/Ramyel/EPDS---MACK/wiki/UC01.005-Efetuar-Consulta)
 
 [Página Inicial](https://github.com/Ramyel/EPDS---MACK/wiki)
 
