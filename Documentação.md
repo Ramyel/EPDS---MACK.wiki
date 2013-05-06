@@ -3,6 +3,7 @@ Contém os Use Cases do Projeto de Implementação de um sistema para Caixa Elet
 Use Cases:
 
 [Efetuar Login](https://github.com/Ramyel/EPDS---MACK/wiki/UC01.001---Efetuar-Login)
+Este caso de uso, descreve a forma utilizada pelo usuário para obter acesso e em seguida utilizar o sistema bancário.
 
 [Sacar Valor](https://github.com/Ramyel/EPDS---MACK/wiki/UC01.002-Sacar-Valor)
 
