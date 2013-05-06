@@ -10,7 +10,6 @@ Este caso de uso, descreve a forma utilizada pelo usuário para obter acesso e e
 
 [Sacar Valor](https://github.com/Ramyel/EPDS---MACK/wiki/UC01.002-Sacar-Valor)
 
-
 ***
 
 [Efetuar Depósito](https://github.com/Ramyel/EPDS---MACK/wiki/UC01.003-Efetuar-Dep%C3%B3sito)
