@@ -1,4 +1,4 @@
-Contém os Use Cases do Projeto de Implementação de um sistema para Caixa Eletrônico.
+Página com os links para a documentação da implementação do software para um Caixa Eletrônico.
 
 [Página Inicial](https://github.com/Ramyel/EPDS---MACK/wiki)
 
