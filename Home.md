@@ -6,4 +6,5 @@ A seguir será disponibilizado o projeto onde estão descritas as classes e fun�
 
 [Documentação](https://github.com/Ramyel/EPDS---MACK/wiki/Documenta%C3%A7%C3%A3o)
 
+[Casos de Teste](https://github.com/Ramyel/EPDS---MACK/wiki/Casos-de-Teste)
 
