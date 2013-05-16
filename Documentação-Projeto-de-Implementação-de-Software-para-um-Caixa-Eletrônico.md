@@ -49,4 +49,8 @@ O gerenciamento de mudanças de requisitos trata as seguintes etapas:
 
 * Como resultado dessa negociação ocorrerá ou não a mudança solicitada.
 
+6. Documentos Relacionados
+Os demais documentos relacionados à documentação, estarão disponíveis em:
+
+
 
