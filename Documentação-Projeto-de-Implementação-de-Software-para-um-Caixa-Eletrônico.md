@@ -43,7 +43,7 @@ O gerenciamento de mudanças de requisitos trata as seguintes etapas:
 
 * O responsável da fábrica por receber essa mudança sugerida é o Analista de Sistemas;
 
-* O Analista de Sistemas juntamente com o Gerente de Projeto analisarão tal mudança e avaliarão o impacto da mesma no sistema;
+* O Analista de Sistemas juntamente com o Gerente de Projeto irão analisar tal mudança e avaliar o impacto da mesma no sistema;
 
 * O Gerente do Projeto juntamente com o cliente negociam a mudança pretendida;
 
