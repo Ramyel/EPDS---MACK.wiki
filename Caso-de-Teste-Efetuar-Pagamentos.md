@@ -16,8 +16,8 @@
 <td style=text-align: left>Alta</td></tr>
 
 <tr><th align="left">Procedimentos:</th>
-<td>1. O Usuário (Cliente) solicita a opção para Pagamentos 
-<p>2. O Terminal solicita os dados do boleto</p>
+<td>1. O Usuário (Cliente) solicita a opção para Pagamentos. 
+<p>2. O Terminal solicita os dados do boleto.</p>
 <p>3. O Usuário insere os dados referentes ao boleto.</p>
 <p>4. O Terminal valida os dados e carrega as informações.</p>
 <p>5. O Terminal solicita a senha do cartão para efetuar o pagamento.</p>
@@ -52,7 +52,7 @@
 <td style=text-align: left>Média</td></tr>
 
 <tr><th align="left">Procedimentos:</th>
-<td>1. O Usuário (Cliente) solicita a opção para Pagamentos
+<td>1. O Usuário (Cliente) solicita a opção para Pagamentos.
 <p>2. O Terminal solicita os dados do boleto.</p>
 <p>3. O Usuário insere os dados referentes ao boleto.</p>
 <p>4. O Terminal valida os dados e carrega as informações.</p>
