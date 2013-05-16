@@ -1,10 +1,10 @@
-# 1. Introdução
+
 Este documento tem por finalidade a padronização das informações referentes à primeira versão do desenvolvimento do software para um Caixa Eletrônico multibanco.
 
-# 2. Público Alvo
+# 1. Público Alvo
 Esta documentação destina-se aos Gerentes de Projeto, Analista de Sistemas, Programadores e Testadores de Software, uma vez que todos têm que possuir o conhecimento para o desenvolvimento de tal sistema.
 
-# 3. Escopo do Projeto 
+# 2. Escopo do Projeto 
 O programa irá controlar um caixa eletrônico multibanco, onde irá realizar serviços como saques, depósitos, pagamentos, transferências, consultas e impressão de comprovantes. 
 O programa irá atuar com um login (acesso) de cada vez através da validação da conta e senha do usuário (cliente) realizada pela inserção do cartão no caixa. 
 
@@ -20,7 +20,7 @@ Caso o cliente errar a senha ou o banco determinar que a senha é inválida, o c
 
 O caixa terá um interruptor de chave que irá permitir que um operador inicie ou pare o serviço do caixa. Depois de liga, o operador deve digitar o valor total de dinheiro presente no caixa. A máquina só poderá ser desligada quando não estiver em uso com um cliente. Quando o interruptor for desligado, o operador poderá remover envelopes de depósito e recarregar a máquina com dinheiro, etc. O programa do caixa também irá manter um log de atividade para verificar ambigüidades ou resolver problemas decorrentes de falha de hardware no meio de uma operação. As inscrições serão feitas no log quando o caixa eletrônico for iniciado e desligado. As entradas de log podem conter números de cartões e valores, mas nunca irá conter uma senha.
 
-# 4.1 Atores do Projeto
+# 3. Atores do Projeto
 
 <table border="5">
 <tr><th align="left">Ator</th>
@@ -31,7 +31,7 @@ O caixa terá um interruptor de chave que irá permitir que um operador inicie o
 <td style=text-align: left;"> Realizará as funções de manutenção no Caixa Eletrônico tais como a retirada de envelopes inseridos de depósitos bem como a inserção de valores no Caixa Eletrônico.</td></tr>
 </table>
 
-# 4.2 Visão Geral
+# 4. Visão Geral
 Com a finalidade de ilustrar uma visão geral do projeto, é apresentado o diagrama de Caso de Uso do sistema.
 
 ![Diagrama](http://farm8.staticflickr.com/7318/8720499457_cca37cf841_b.jpg)
