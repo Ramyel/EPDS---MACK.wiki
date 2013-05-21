@@ -27,3 +27,5 @@ Caso de uso referente a opção disponibilizada ao usuário, para que o mesmo vi
 ***
 
 [Página Inicial](https://github.com/Ramyel/EPDS---MACK/wiki)
+
+[Documentação](https://github.com/Ramyel/EPDS---MACK/wiki/Documenta%C3%A7%C3%A3o-Projeto-de-Implementa%C3%A7%C3%A3o-de-Software-para-um-Caixa-Eletr%C3%B4nico)
