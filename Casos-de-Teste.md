@@ -12,3 +12,11 @@ Lista dos casos de Teste
 [Efetuar Transferência](https://github.com/Ramyel/EPDS---MACK/wiki/Caso-de-Teste-Efetuar-Transfer%C3%AAncia)
 
 [Sacar Valor](https://github.com/Ramyel/EPDS---MACK/wiki/Caso-de-Teste-Sacar-Valor)
+
+
+***
+
+[Página Inicial](https://github.com/Ramyel/EPDS---MACK/wiki)
+
+
+[Documentação](https://github.com/Ramyel/EPDS---MACK/wiki/Documenta%C3%A7%C3%A3o-Projeto-de-Implementa%C3%A7%C3%A3o-de-Software-para-um-Caixa-Eletr%C3%B4nico)
