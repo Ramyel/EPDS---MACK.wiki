@@ -14,10 +14,6 @@ Lista dos casos de Teste
 [Sacar Valor](https://github.com/Ramyel/EPDS---MACK/wiki/Caso-de-Teste-Sacar-Valor)
 
 
-***
-
-[Página Inicial](https://github.com/Ramyel/EPDS---MACK/wiki)
-
 
 ***
 
