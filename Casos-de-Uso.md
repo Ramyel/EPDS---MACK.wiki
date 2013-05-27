@@ -26,6 +26,18 @@ Descrição do processo de transferência de valores entre contas existentes e a
 Caso de uso referente a opção disponibilizada ao usuário, para que o mesmo visualize os valores disponíveis em sua conta corrente ou poupança.
 ***
 
+[UC02.001 - Ligar Terminal](https://github.com/Ramyel/EPDS---MACK/wiki/UC02.001-Ligar-Terminal)
+
+Caso de uso que descreve o processo inicial do uso do Terminal (Caixa Eletrônico).
+***
+
+[UC02.002 - Manter Terminal](https://github.com/Ramyel/EPDS---MACK/wiki/UC02.002-Manter-Terminal)
+
+Este Caso de Uso descreve as operações de manutenção do Terminal (Caixa Eletrônico).
+
+
+***
+
 
 <table>
 <tbody><tr>
