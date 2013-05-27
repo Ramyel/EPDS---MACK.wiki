@@ -67,4 +67,3 @@ Caso de uso referente a opção disponibilizada ao usuário, para que o mesmo vi
 
 </tr>
 </tbody></table>
-[Página Inicial](https://github.com/Ramyel/EPDS---MACK/wiki)
