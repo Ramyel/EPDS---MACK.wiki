@@ -1,4 +1,3 @@
-
 Este documento tem por finalidade a padronização das informações referentes à primeira versão do desenvolvimento do software para um Caixa Eletrônico multibanco.
 
 # 1. Público Alvo
@@ -55,5 +54,7 @@ Os demais documentos relacionados à documentação, estarão disponíveis em:
 [Casos de Uso](https://github.com/Ramyel/EPDS---MACK/wiki/Casos-de-Uso)
 
 [Casos de Teste](https://github.com/Ramyel/EPDS---MACK/wiki/Casos-de-Teste)
+
+[Diagramas de Sequência](https://github.com/Ramyel/EPDS---MACK/wiki/Diagramas-de-Sequ%C3%AAncia)
 
 
