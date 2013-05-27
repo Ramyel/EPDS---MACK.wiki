@@ -29,7 +29,7 @@ Segue abaixo o diagrama de sequencia para efetuar a consulta de saldo pelo caixa
 <th class="" style="white-space:nowrap;background:#ddddff;text-align:right;">Diagramas de Sequência</th>
 <td colspan="1" class="" style="text-align:left;width:100%;font-size:95%;"><a href="https://github.com/Ramyel/EPDS---MACK/wiki/Diagrama-de-sequ%C3%AAncia:-Efetuar-login." title="Efetuar Login">Efetuar Login</a>
 <span style="font-weight:bold;">&nbsp;·</span> 
-<a href="https://github.com/Ramyel/EPDS---MACK/wiki/Diagrama-de-sequ%C3%AAncia:-Efetuar-consulta." title="Efetuar Consulta">Efetuar Consulta</a>
+<<a href="https://github.com/Ramyel/EPDS---MACK/wiki/Diagrama-de-sequ%C3%AAncia:-Efetuar-consulta." title="Efetuar Consulta">Efetuar Consulta</a>
 <span style="font-weight:bold;">&nbsp;·</span> 
 <a href="https://github.com/Ramyel/EPDS---MACK/wiki/Diagrama-de-sequ%C3%AAncia:-Sacar-valor." title="Efetuar Saque">Efetuar Saque</a>
 <span style="font-weight:bold;">&nbsp;·</span> 
