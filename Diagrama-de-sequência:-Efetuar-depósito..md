@@ -33,7 +33,7 @@ Segue abaixo o diagrama de sequência para efetuar depósito no caixa eletrônic
 <span style="font-weight:bold;">&nbsp;·</span> 
 <a href="https://github.com/Ramyel/EPDS---MACK/wiki/Diagrama-de-sequ%C3%AAncia:-Sacar-valor." title="Efetuar Saque">Efetuar Saque</a>
 <span style="font-weight:bold;">&nbsp;·</span> 
-<a href="https://github.com/Ramyel/EPDS---MACK/wiki/Diagrama-de-sequ%C3%AAncia:-Efetuar-dep%C3%B3sito." title="Efetuar Depósito">Efetuar Depósito</a>
+<<a href="https://github.com/Ramyel/EPDS---MACK/wiki/Diagrama-de-sequ%C3%AAncia:-Efetuar-dep%C3%B3sito." title="Efetuar Depósito">Efetuar Depósito</a>
 <span style="font-weight:bold;">&nbsp;·</span> 
 <a href="https://github.com/Ramyel/EPDS---MACK/wiki/Diagrama-de-sequ%C3%AAncia:-Efetuar-pagamento." title="Efetuar Pagamento">Efetuar Pagamento</a>
 <span style="font-weight:bold;">&nbsp;·</span> 
