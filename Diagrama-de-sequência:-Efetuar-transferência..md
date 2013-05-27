@@ -37,7 +37,7 @@ Segue abaixo o diagrama de sequência para efetuar transferências, no qual é p
 <span style="font-weight:bold;">&nbsp;·</span> 
 <a href="https://github.com/Ramyel/EPDS---MACK/wiki/Diagrama-de-sequ%C3%AAncia:-Efetuar-pagamento." title="Efetuar Pagamento">Efetuar Pagamento</a>
 <span style="font-weight:bold;">&nbsp;·</span> 
-<a href="https://github.com/Ramyel/EPDS---MACK/wiki/Diagrama-de-sequ%C3%AAncia:-Efetuar-transfer%C3%AAncia." title="Efetuar Transferência">Efetuar Transferência</a>
+<<a href="https://github.com/Ramyel/EPDS---MACK/wiki/Diagrama-de-sequ%C3%AAncia:-Efetuar-transfer%C3%AAncia." title="Efetuar Transferência">Efetuar Transferência</a>
 	</tr>
 <tr>
 <th class="" style="white-space:nowrap;background:#ddddff;text-align:right;">Casos de Teste</th>
