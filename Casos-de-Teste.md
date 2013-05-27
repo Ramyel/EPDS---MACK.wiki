@@ -36,6 +36,10 @@ Lista dos casos de Teste
 <a href="https://github.com/Ramyel/EPDS---MACK/wiki/UC01.004-Efetuar-Transfer%C3%AAncia" title="UC01.004 Efetuar Transferência">UC01.004 Efetuar Transferência</a>
 <span style="font-weight:bold;">&nbsp;·</span> 
 <a href="https://github.com/Ramyel/EPDS---MACK/wiki/UC01.005-Efetuar-Consulta" title="UC01.005 Efetuar Consulta">UC01.005 Efetuar Consulta</a>
+<span style="font-weight:bold;">&nbsp;·</span> 
+<a href="https://github.com/Ramyel/EPDS---MACK/wiki/UC02.001-Ligar-Terminal" title="UC02.001 Ligar Terminal">UC02.001 Ligar Terminal</a>
+<span style="font-weight:bold;">&nbsp;·</span> 
+<a href="https://github.com/Ramyel/EPDS---MACK/wiki/UC02.002-Manter-Terminal" title="UC02.002 Manter Terminal">UC02.002 Manter Terminal</a>
 </td>
 	<tr>
 <th class="" style="white-space:nowrap;background:#ddddff;text-align:right;">Diagramas de Sequência</th>
